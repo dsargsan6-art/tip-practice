@@ -1,0 +1,6 @@
+{
+  "name": "pr9-nodejs-server",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": { "start": "node server.js" }
+}
